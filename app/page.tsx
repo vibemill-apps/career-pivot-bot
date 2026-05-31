@@ -81,7 +81,7 @@ export default function Home() {
   ];
 
   return (
-    <div className="flex flex-col h-screen max-w-2xl mx-auto bg-gray-50">
+    <div className="flex flex-col h-screen max-w-2xl mx-auto bg-gray-49">
       {/* Header */}
       <div className="bg-white border-b p-4 flex items-center gap-3">
         <div className="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold text-lg">
